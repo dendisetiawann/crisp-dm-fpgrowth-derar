@@ -28,14 +28,22 @@ Department of Informatics Engineering, Faculty of Science and Technology, Univer
 
 - **Sparse-data calibration finding:** Applying DERAR's illustrative static stability cutoff (`>= 0.80`) retains **0 rules** on *Groceries* (maximum observed stability `0.700`). Calibrating Stage 1 adaptively via dataset median stability (`>= 0.246`) with `Lift > 1` yields 101 high-lift rules with controlled `whole milk` dominance (`45.5%`).
 
-## How to Reproduce (Google Colab)
-1. Open [Google Colab](https://colab.research.google.com/).
-2. Choose **File → Upload notebook** (or open directly from the **GitHub** tab) and select `Association_Rules_DERAR_CRISP_DM_Kelompok_1.ipynb`.
-3. Click **Runtime → Run all**. The notebook automatically:
-   - installs `mlxtend` if not already available,
-   - downloads `groceries - groceries.csv` and verifies its exact SHA-256 checksum (`647a3682b3056ba11285e539b13146eecf7a27063491d4b09b4c531736d0a980`),
-   - runs all 6 CRISP-DM phases deterministically, and
-   - exports all 5 result tables (`aturan_derar_final.csv`, `aturan_fpgrowth_baseline.csv`, `evaluasi_model.csv`, `rekomendasi_bundling_prioritas.csv`, and `ringkasan.json`) into `hasil_presentasi_derar/`.
+## Reproduction
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dendisetiawann/crisp-dm-fpgrowth-derar/blob/main/Association_Rules_DERAR_CRISP_DM_Kelompok_1.ipynb)
+
+1. Click the **Open in Colab** badge above to launch `Association_Rules_DERAR_CRISP_DM_Kelompok_1.ipynb` directly from this repository.
+2. Select **Runtime → Run all** to execute the full CRISP-DM pipeline end-to-end.
+
+The notebook is fully self-contained: it installs `mlxtend` if needed, downloads and verifies the *Groceries* dataset via SHA-256 checksum, reproduces every table and figure deterministically, and saves all CSV/JSON outputs into `hasil_presentasi_derar/`.
+
+<details>
+<summary>Dataset checksum &amp; exported output files</summary>
+
+- **Dataset SHA-256:** `647a3682b3056ba11285e539b13146eecf7a27063491d4b09b4c531736d0a980`
+- **Exported files (`hasil_presentasi_derar/`):** `aturan_derar_final.csv`, `aturan_fpgrowth_baseline.csv`, `evaluasi_model.csv`, `rekomendasi_bundling_prioritas.csv`, `ringkasan.json`
+
+</details>
 
 ## Dataset & Primary References
 - **Dataset:** Hahsler, M., Hornik, K., & Reutterer, T. (2006). *Implications of probabilistic data modeling for mining association rules*. Springer. https://doi.org/10.1007/3-540-31314-1_73
