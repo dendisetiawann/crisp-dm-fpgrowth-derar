@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, notebook, or experimental outputs, please cite this software release."
+type: software
+title: "Dynamic Association Rule Mining for Sparse Retail Baskets: Comparing FP-Growth and DERAR (CRISP-DM Experiment)"
+version: "1.0.0"
+date-released: "2026-12-10"
+license: MIT
+authors:
+  - family-names: Pasaribu
+    given-names: Apri Supandi
+    affiliation: "Department of Informatics Engineering, Faculty of Science and Technology, Universitas Islam Negeri Sultan Syarif Kasim Riau"
+  - family-names: Setiawan
+    given-names: Dendi
+    affiliation: "Department of Informatics Engineering, Faculty of Science and Technology, Universitas Islam Negeri Sultan Syarif Kasim Riau"
+  - family-names: Alif
+    given-names: M. Wildan
+    affiliation: "Department of Informatics Engineering, Faculty of Science and Technology, Universitas Islam Negeri Sultan Syarif Kasim Riau"
+keywords:
+  - association rule mining
+  - CRISP-DM
+  - DERAR
+  - FP-Growth
+  - market basket analysis
+  - sparse transaction data
