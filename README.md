@@ -35,13 +35,13 @@ Department of Informatics Engineering, Faculty of Science and Technology, Univer
 1. Click the **Open in Colab** badge above to launch `Association_Rules_DERAR_CRISP_DM_Kelompok_1.ipynb` directly from this repository.
 2. Select **Runtime → Run all** to execute the full CRISP-DM pipeline end-to-end.
 
-The notebook is fully self-contained: it installs `mlxtend` if needed, downloads and verifies the *Groceries* dataset via SHA-256 checksum, reproduces every table and figure deterministically, and saves all CSV/JSON outputs into `hasil_presentasi_derar/`.
+The notebook is fully self-contained: it installs `mlxtend` if needed, downloads and verifies the *Groceries* dataset via SHA-256 checksum, reproduces every table and figure deterministically, and saves all CSV/JSON outputs into `results/`.
 
 <details>
 <summary>Dataset checksum &amp; exported output files</summary>
 
 - **Dataset SHA-256:** `647a3682b3056ba11285e539b13146eecf7a27063491d4b09b4c531736d0a980`
-- **Exported files (`hasil_presentasi_derar/`):** `aturan_derar_final.csv`, `aturan_fpgrowth_baseline.csv`, `evaluasi_model.csv`, `rekomendasi_bundling_prioritas.csv`, `ringkasan.json`
+- **Exported files (`results/`):** `aturan_derar_final.csv`, `aturan_fpgrowth_baseline.csv`, `evaluasi_model.csv`, `rekomendasi_bundling_prioritas.csv`, `ringkasan.json`
 
 </details>
 
